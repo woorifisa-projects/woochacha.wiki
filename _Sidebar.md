@@ -11,10 +11,13 @@
 <h2>🔮 팀 문화</h2>
 <ul>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">📝 그라운드 룰</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">📝 그라운드 룰</a>
   </li>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">📌 컨벤션</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/FE-Code-convention">📌 프론트 컨벤션</a>
+  </li>
+  <li>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/BE-Code-Convention">📌 백 컨벤션</a>
   </li>
   <li>
     <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">🌳 브랜치 전략</a>
