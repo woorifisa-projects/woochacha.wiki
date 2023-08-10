@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/woorifisa-projects/woochacha/wiki">HOME</a></h1>
 <br/>
 
-<h2>팀 소개</h2>
+<h2>🚙 팀 소개 🚗</h2>
 <ul>
   <li>
     <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">팀원</a>
@@ -10,55 +10,55 @@
 
 <br/>
 
-<h2>팀 문화</h2>
+<h2>🔮 팀 문화</h2>
 <ul>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">그라운드 룰</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">📝 그라운드 룰</a>
   </li>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">컨벤션</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">📌 컨벤션</a>
   </li>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">브랜치 전략</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">🌳 브랜치 전략</a>
   </li>
 </ul>
 
 <br/>
 
-<h2>개발 문서</h2>
+<h2>📓 개발 문서</h2>
 <ul>
   <li>
-    <a href="#">피그마</a>
+    <a href="#">🎨 피그마</a>
   </li>
   <li>
-    <a href="https://miro.com/app/board/uXjVMwSpu7Y=/">비즈니스 모델 플로우 차트</a>
+    <a href="https://miro.com/app/board/uXjVMwSpu7Y=/">📈 비즈니스 모델 플로우 차트</a>
   </li>
   <li>
-    <a href="#">기술 스택</a>
+    <a href="#">🛠️ 기술 스택</a>
   </li>
   <li>
-    <a href="#">Backlog</a>
+    <a href="#">🍃 Backlog</a>
   </li>
   <li>
-    <a href="#">API 명세서</a>
+    <a href="#">📑 API 명세서</a>
   </li>
   <li>
-    <a href="#">기술블로그</a>
+    <a href="#">👾 기술블로그</a>
   </li>
 </ul>
 
 <br/>
 
-<h2>데일리 스크럼</h2>
+<h2>🧐 데일리 스크럼</h2>
 <ul>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">팀원</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼 달력</a>
   </li>
 </ul>
 
 <br/>
 
-<h2>스프린트</h2>
+<h2>🏃🏻 스프린트</h2>
 <ul>
   <li>
     <a href="#">1주차</a>
