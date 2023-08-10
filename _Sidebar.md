@@ -20,7 +20,7 @@
     <a href="https://github.com/woorifisa-projects/woochacha/wiki/BE-Code-Convention">📌 백 컨벤션</a>
   </li>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">🌳 브랜치 전략</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/Git-flow-%EC%A0%84%EB%9E%B5">🌳 브랜치 전략</a>
   </li>
 </ul>
 
