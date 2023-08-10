@@ -4,7 +4,7 @@
 <h2>🚙 팀 소개 🚗</h2>
 <ul>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">팀원</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%ED%8C%80%EC%9B%90">🙋🏻 팀원</a>
   </li>
 </ul>
 
@@ -28,7 +28,7 @@
 <h2>📓 개발 문서</h2>
 <ul>
   <li>
-    <a href="#">🎨 피그마</a>
+    <a href="https://www.figma.com/file/ufSXIDIS64HIPALamMFoFa/%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0?type=design&node-id=0%3A1&mode=design&t=OP8d9p6OwlyHfIIK-1">🎨 피그마</a>
   </li>
   <li>
     <a href="https://miro.com/app/board/uXjVMwSpu7Y=/">📈 비즈니스 모델 플로우 차트</a>
@@ -52,7 +52,7 @@
 <h2>🧐 데일리 스크럼</h2>
 <ul>
   <li>
-    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼 달력</a>
+    <a href="https://github.com/woorifisa-projects/woochacha/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">📆 데일리 스크럼 달력</a>
   </li>
 </ul>
 
@@ -61,6 +61,6 @@
 <h2>🏃🏻 스프린트</h2>
 <ul>
   <li>
-    <a href="#">1주차</a>
+    <a href="#">💭 1주차</a>
   </li>
 </ul>
