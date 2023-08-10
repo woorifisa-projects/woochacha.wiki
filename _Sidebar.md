@@ -1,6 +1,4 @@
 <h1><a href="https://github.com/woorifisa-projects/woochacha/wiki">HOME</a></h1>
-<br/>
-
 <h2>🚙 팀 소개 🚗</h2>
 <ul>
   <li>
